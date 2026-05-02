@@ -1,0 +1,224 @@
+/*TABLET*/
+
+@media screen and (min-width: 768px) {
+
+    /*configs iniciais*/
+
+    .descs {
+        max-width: 500px;
+    }
+
+    .btn-gold, .btn-line {
+        max-width: 300px;
+    }
+
+    /*header*/
+
+    .nav {
+        position: static;
+        width: auto;
+        height: auto;
+        box-shadow: none;
+        flex-flow: row nowrap;
+        background-color: transparent;
+        gap: var(--espaco-p);
+    }
+
+    .link {
+        color: var(--creme-secundario);
+    }
+
+    .menu {
+        display: none;
+    }
+
+    /*hero*/
+
+    #hero .container {
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    .txt-hero {
+        max-width: 600px;
+    }
+
+    .img-hero {
+        max-height: 400px;
+    }
+
+    /*serviços*/
+
+    .cards-servicos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-servicos {
+        height: 100%;
+    }
+
+    /*sobre*/
+
+    .img-sobre {
+        max-height: 600px;
+        width: auto;
+    }
+
+    .txt-sobre {
+        max-width: 600px;
+    }
+
+    .cards-sobre {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /*depoimentos*/
+
+    .cards-depoimentos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-depoimentos {
+        height: 100%;
+    }
+
+    /*contato*/
+
+    #contato .container {
+        flex-flow: row nowrap;
+        justify-content: space-between;
+    }
+
+    .txt-contato {
+        max-width: 300px;
+        align-items: flex-start;
+        text-align: start;
+    }
+
+    .gatilhos-contato {
+        max-width: 300px;
+    }
+
+    .actions-contato {
+        align-items: flex-start;
+    }
+}    
+
+/*DESKTOP*/
+
+@media screen and (min-width: 1024px) {
+
+    /*configs iniciais*/
+
+    .btn-gold, .btn-line {
+        max-width: 250px;
+    }
+
+    /*header*/
+
+    .head .btn-gold {
+        display: block;
+        width: auto;
+        padding: 10px 12px;
+    }
+
+    /*hero*/
+
+    #hero {
+        min-height: unset;
+        height: min(100svh, 1080px);
+    }
+
+    #hero .container {
+        min-height: unset;
+        height: min(100svh, 1080px);
+        flex-flow: row nowrap;
+        justify-content: flex-start;
+    }
+
+    .txt-hero {
+        align-items: flex-start;
+        text-align: start;
+    }
+
+    .title-hero {
+        line-height: 1.1;
+    }
+
+    .actions-hero {
+        align-items: flex-start;
+    }
+
+    .img-hero {
+        position: absolute;
+        bottom: 0;
+        right: calc((100vw - 1350px) / 2);
+        height: 600px;
+        max-height: none;
+    }
+
+    /*serviços*/
+
+    .cards-servicos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /*sobre*/
+
+    #sobre .container {
+        flex-flow: row nowrap;
+        justify-content: space-between;
+    }
+
+    .img-sobre {
+        max-width: 450px;
+    }
+
+    .right-sobre {
+        align-items: flex-start;
+        text-align: start;
+        max-width: 400px;
+    }
+
+    .txt-sobre {
+        align-items: flex-start;
+        text-align: start;
+    }
+
+    .title-sobre {
+        line-height: 1.2;
+    }
+
+    .cards-sobre {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        place-items: center;
+    }
+
+    /*depoimentos*/
+
+    .cards-depoimentos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /*contato*/
+
+    .title-contato {
+        line-height: 1.2;
+    }
+}  
+
+/*DESKTOP LARGE*/
+
+@media screen and (min-width: 1728px) {
+
+    /*hero*/
+
+    .img-hero {
+        right: calc((100vw - 1500px) / 2);
+        height: 750px;
+    }
+}
